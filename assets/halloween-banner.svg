@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Halloween banner: spider webs, bats and pumpkins">
+  <style>
+    @keyframes dangle  { 0%,100% { transform: translateY(-20px); } 50% { transform: translateY(25px); } }
+    @keyframes fly {
+      0%   { transform: translate(-520px, 10px); opacity: 0; }
+      8%   { opacity: 1; }
+      25%  { transform: translate(-180px, -20px); }
+      50%  { transform: translate(160px, 0px); }
+      75%  { transform: translate(480px, -25px); }
+      92%  { opacity: 1; }
+      100% { transform: translate(860px, 5px); opacity: 0; }
+    }
+    @keyframes flap    { 0%,100% { transform: scaleY(1); } 50% { transform: scaleY(.45); } }
+    @keyframes flicker { 0%,100% { opacity: 1; } 40% { opacity: .6; } 60% { opacity: .95; } 80% { opacity: .5; } }
+    @keyframes twinkle { 0%,100% { opacity: .2; } 50% { opacity: 1; } }
+
+    .spider  { animation: dangle 4.5s ease-in-out infinite; }
+    .bat     { animation: fly 12s linear infinite; }
+    .b2      { animation-duration: 15s; animation-delay: -6s; }
+    .b3      { animation-duration: 18s; animation-delay: -11s; }
+    .wing    { transform-box: fill-box; transform-origin: center; animation: flap .4s ease-in-out infinite; }
+    .flicker { animation: flicker 1.8s ease-in-out infinite; }
+    .f2 { animation-delay: -.6s; } .f3 { animation-delay: -1.2s; }
+    .star    { animation: twinkle 3s ease-in-out infinite; }
+    .s2 { animation-delay: -1s; } .s3 { animation-delay: -2s; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .spider, .bat, .wing, .flicker, .star { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0614"/>
+      <stop offset="1" stop-color="#1a0b2e"/>
+    </linearGradient>
+    <radialGradient id="moonGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fde68a" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#fde68a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="1200" height="260" fill="url(#sky)"/>
+
+  <!-- Stars -->
+  <g fill="#e9d5ff">
+    <circle class="star"    cx="420" cy="40"  r="1.6"/>
+    <circle class="star s2" cx="520" cy="70"  r="1.2"/>
+    <circle class="star s3" cx="700" cy="30"  r="1.5"/>
+    <circle class="star"    cx="780" cy="95"  r="1.1"/>
+    <circle class="star s2" cx="300" cy="200" r="1.3"/>
+    <circle class="star s3" cx="640" cy="200" r="1"/>
+  </g>
+
+  <!-- Moon -->
+  <circle cx="880" cy="70" r="70" fill="url(#moonGlow)"/>
+  <circle cx="880" cy="70" r="32" fill="#fef3c7"/>
+  <circle cx="870" cy="62" r="5" fill="#fde68a"/>
+  <circle cx="892" cy="80" r="3.5" fill="#fde68a"/>
+
+  <!-- Web, top-left -->
+  <g fill="none" stroke="#cbd5e1" stroke-width="1.1" stroke-linejoin="round" opacity=".55">
+    <path d="M0 0 L200 0 M0 0 L190 62 M0 0 L162 118 M0 0 L118 162 M0 0 L62 190 M0 0 L0 200"/>
+    <polyline points="50,0 48,15 40,29 29,40 15,48 0,50"/>
+    <polyline points="95,0 90,29 77,56 56,77 29,90 0,95"/>
+    <polyline points="140,0 133,43 113,82 82,113 43,133 0,140"/>
+    <polyline points="185,0 176,57 150,109 109,150 57,176 0,185"/>
+  </g>
+
+  <!-- Web, top-right (mirrored) -->
+  <g transform="translate(1200,0) scale(-1,1)" fill="none" stroke="#cbd5e1" stroke-width="1.1" stroke-linejoin="round" opacity=".55">
+    <path d="M0 0 L200 0 M0 0 L190 62 M0 0 L162 118 M0 0 L118 162 M0 0 L62 190 M0 0 L0 200"/>
+    <polyline points="50,0 48,15 40,29 29,40 15,48 0,50"/>
+    <polyline points="95,0 90,29 77,56 56,77 29,90 0,95"/>
+    <polyline points="140,0 133,43 113,82 82,113 43,133 0,140"/>
+    <polyline points="185,0 176,57 150,109 109,150 57,176 0,185"/>
+  </g>
+
+  <!-- Hanging spider (left of the title) -->
+  <g transform="translate(240,60)">
+    <g class="spider">
+      <line x1="0" y1="-400" x2="0" y2="0" stroke="#cbd5e1" stroke-width="1" opacity=".7"/>
+      <g fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round">
+        <path d="M-5 8 q-12 -10 -18 -2"/><path d="M-6 12 q-14 -4 -20 6"/>
+        <path d="M-6 16 q-12 4 -16 14"/><path d="M-5 20 q-8 8 -10 18"/>
+        <path d="M5 8 q12 -10 18 -2"/><path d="M6 12 q14 -4 20 6"/>
+        <path d="M6 16 q12 4 16 14"/><path d="M5 20 q8 8 10 18"/>
+      </g>
+      <ellipse cx="0" cy="16" rx="9" ry="11" fill="#1a0b2e" stroke="#ff7518" stroke-width="1.4"/>
+      <circle cx="0" cy="2" r="6" fill="#1a0b2e" stroke="#ff7518" stroke-width="1.2"/>
+      <circle cx="-2.2" cy="1.5" r="1.4" fill="#ef4444"/>
+      <circle cx="2.2" cy="1.5" r="1.4" fill="#ef4444"/>
+    </g>
+  </g>
+
+  <!-- Bats -->
+  <g transform="translate(400,55)"><g class="bat">
+    <g transform="scale(1.6)">
+      <path class="wing" fill="#2e1065" stroke="#a78bfa" stroke-width=".8"
+        d="M0 2 C-4 -4 -10 -8 -22 -6 C-18 -2 -18 2 -20 6 C-14 2 -8 4 -4 8 L0 6 L4 8 C8 4 14 2 20 6 C18 2 18 -2 22 -6 C10 -8 4 -4 0 2 Z"/>
+      <path fill="#2e1065" d="M-3 0 L-4 -6 L-1 -2 L1 -2 L4 -6 L3 0 Z"/>
+    </g>
+  </g></g>
+  <g transform="translate(620,70)"><g class="bat b2">
+    <g transform="scale(1.2)">
+      <path class="wing" fill="#2e1065" stroke="#a78bfa" stroke-width=".8"
+        d="M0 2 C-4 -4 -10 -8 -22 -6 C-18 -2 -18 2 -20 6 C-14 2 -8 4 -4 8 L0 6 L4 8 C8 4 14 2 20 6 C18 2 18 -2 22 -6 C10 -8 4 -4 0 2 Z"/>
+      <path fill="#2e1065" d="M-3 0 L-4 -6 L-1 -2 L1 -2 L4 -6 L3 0 Z"/>
+    </g>
+  </g></g>
+  <g transform="translate(760,40)"><g class="bat b3">
+    <g transform="scale(1.4)">
+      <path class="wing" fill="#2e1065" stroke="#a78bfa" stroke-width=".8"
+        d="M0 2 C-4 -4 -10 -8 -22 -6 C-18 -2 -18 2 -20 6 C-14 2 -8 4 -4 8 L0 6 L4 8 C8 4 14 2 20 6 C18 2 18 -2 22 -6 C10 -8 4 -4 0 2 Z"/>
+      <path fill="#2e1065" d="M-3 0 L-4 -6 L-1 -2 L1 -2 L4 -6 L3 0 Z"/>
+    </g>
+  </g></g>
+
+  <!-- Title -->
+  <text xml:space="preserve" x="600" y="132" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="34" font-weight="700"><tspan fill="#c084fc">const</tspan><tspan fill="#e9d5ff"> mood</tspan><tspan fill="#94a3b8"> = </tspan><tspan fill="#ff7518">trick</tspan><tspan fill="#fde047"> ?? </tspan><tspan fill="#ff7518">treat</tspan><tspan fill="#94a3b8">;</tspan></text>
+  <text x="600" y="164" text-anchor="middle" fill="#a78bfa"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="15">// happy haunting from Antananarivo</text>
+
+  <!-- Ground -->
+  <path d="M0 232 Q300 208 600 228 T1200 222 V260 H0 Z" fill="#07030d"/>
+
+  <!-- Pumpkin, left -->
+  <g transform="translate(110,222) scale(.8)">
+    <path d="M-3 -30 q1 -12 9 -16 l3 4 q-6 3 -6 12 z" fill="#4d7c0f"/>
+    <ellipse cx="-18" cy="0" rx="24" ry="28" fill="#e85d04"/>
+    <ellipse cx="18" cy="0" rx="24" ry="28" fill="#e85d04"/>
+    <ellipse cx="0" cy="0" rx="22" ry="31" fill="#ff7518"/>
+    <g class="flicker" fill="#fde047">
+      <polygon points="-16,-6 -6,-6 -11,-16"/><polygon points="6,-6 16,-6 11,-16"/>
+      <polygon points="-3,2 3,2 0,-4"/>
+      <path d="M-20 8 L-14 14 L-9 9 L-4 15 L0 10 L4 15 L9 9 L14 14 L20 8 Q0 26 -20 8 Z"/>
+    </g>
+  </g>
+
+  <!-- Pumpkin, right (big) -->
+  <g transform="translate(1010,214)">
+    <path d="M-3 -30 q1 -12 9 -16 l3 4 q-6 3 -6 12 z" fill="#4d7c0f"/>
+    <ellipse cx="-18" cy="0" rx="24" ry="28" fill="#e85d04"/>
+    <ellipse cx="18" cy="0" rx="24" ry="28" fill="#e85d04"/>
+    <ellipse cx="0" cy="0" rx="22" ry="31" fill="#ff7518"/>
+    <g class="flicker f2" fill="#fde047">
+      <polygon points="-16,-6 -6,-6 -11,-16"/><polygon points="6,-6 16,-6 11,-16"/>
+      <polygon points="-3,2 3,2 0,-4"/>
+      <path d="M-20 8 L-14 14 L-9 9 L-4 15 L0 10 L4 15 L9 9 L14 14 L20 8 Q0 26 -20 8 Z"/>
+    </g>
+  </g>
+
+  <!-- Pumpkin, right (small) -->
+  <g transform="translate(1095,228) scale(.65)">
+    <path d="M-3 -30 q1 -12 9 -16 l3 4 q-6 3 -6 12 z" fill="#4d7c0f"/>
+    <ellipse cx="-18" cy="0" rx="24" ry="28" fill="#e85d04"/>
+    <ellipse cx="18" cy="0" rx="24" ry="28" fill="#e85d04"/>
+    <ellipse cx="0" cy="0" rx="22" ry="31" fill="#ff7518"/>
+    <g class="flicker f3" fill="#fde047">
+      <polygon points="-16,-6 -6,-6 -11,-16"/><polygon points="6,-6 16,-6 11,-16"/>
+      <polygon points="-3,2 3,2 0,-4"/>
+      <path d="M-20 8 L-14 14 L-9 9 L-4 15 L0 10 L4 15 L9 9 L14 14 L20 8 Q0 26 -20 8 Z"/>
+    </g>
+  </g>
+</svg>

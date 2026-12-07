@@ -20,6 +20,16 @@
 
 ---
 
+### `$ open ./intro.mp4`
+
+<div align="center">
+
+<a href="./assets/presentation.mp4"><img src="./assets/presentation-preview.gif" width="100%" alt="Motion presentation: a MacBook desktop where a cursor opens dock apps and the notch turns into a Dynamic Island announcing each chapter" /></a>
+
+<sub>▶ Click for the full 44-second video with sound</sub>
+
+</div>
+
 ### `$ whoami`
 
 ```ts

@@ -62,7 +62,7 @@ const jimmy = {
 
 <img height="170" src="https://streak-stats.demolab.com?user=jrco-dev&hide_border=true&background=0d1117&stroke=30363d&ring=3fb950&fire=3fb950&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=jrco-dev&bg_color=0d1117&color=c9d1d9&line=3fb950&point=58a6ff&area=true&area_color=3fb950&hide_border=true&custom_title=Contributions%20%E2%80%94%20last%2031%20days" alt="Contribution activity graph" />
+<img width="100%" src="https://raw.githubusercontent.com/jrco-dev/jrco-dev/output/contribution-graph.svg" alt="Contribution graph" />
 
 </div>
 

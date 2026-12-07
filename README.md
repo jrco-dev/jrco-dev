@@ -70,6 +70,10 @@ const jimmy = {
 
 <div align="center">
 
+<img src="https://img.shields.io/badge/Contributions_in_the_last_year-2%2C547-3fb950?style=for-the-badge&logo=github&logoColor=white&labelColor=0d1117" alt="2,547 contributions in the last year" />
+
+<br/><br/>
+
 <img height="170" src="https://streak-stats.demolab.com?user=jrco-dev&hide_border=true&background=0d1117&stroke=30363d&ring=3fb950&fire=3fb950&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3fb950&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
 
 <img width="100%" src="https://raw.githubusercontent.com/jrco-dev/jrco-dev/output/contribution-graph.svg" alt="Contribution graph" />
